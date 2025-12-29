@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday</title>
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    animation: pop 1.5s ease;
+}
+
+.cake {
+    font-size: 80px;
+    animation: bounce 1.5s infinite;
+}
+
+h1 {
+    color: #ff4081;
+}
+
+@keyframes pop {
+    0% { transform: scale(0); }
+    100% { transform: scale(1); }
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+</style>
+</head>
+
+<body>
+<div class="card">
+    <div class="cake">🎂</div>
+    <h1>Happy Birthday ❤️</h1>
+    <p>Wishing you lots of love & happiness 🎉</p>
+</div>
+</body>
+</html>
